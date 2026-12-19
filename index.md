@@ -4,9 +4,9 @@ layout: homepage
 
 ## Welcome to Zhengjia's Homepage!
 
-Presently, I am pursuing my Ph.D. degree at Institute of Computing Technology, Chinese Academy of Sciences ([ICT](https://www.ict.ac.cn/)), under the supervision of [Prof. Juan Cao](https://scholar.google.com/citations?user=fSBdNg0AAAAJ). Prior to this, I received my Bachelor’s degree in Computer Science and Technology from Beijing Jiaotong University, where I was fortunate to work with [Prof. Jitao Sang](https://faculty.bjtu.edu.cn/9129/).
+I received my Ph.D. degree from the Institute of Computing Technology, Chinese Academy of Sciences ([ICT](https://www.ict.ac.cn/)), where I was supervised by [Prof. Juan Cao](https://scholar.google.com/citations?user=fSBdNg0AAAAJ). Before that, I received my Bachelor's degree in Computer Science and Technology from Beijing Jiaotong University, where I was fortunate to work with [Prof. Jitao Sang](https://faculty.bjtu.edu.cn/9129/).
 
-If you have any inquiries or are interested in potential collaboration, please feel free to reach out via e-mail (E-mail: zhengjiawa@qq.com), in either English or Chinese.
+I am sincerely grateful to Prof. Cao for her guidance and support throughout my Ph.D. years, and to my senior in the group [Qiang Sheng](https://sheng-qiang.github.io/) for his patient mentoring and many helpful discussions. Their advice shaped my research on news intent and misinformation, and I learned a great deal from both of them.
 
 ## Research Interests
 
