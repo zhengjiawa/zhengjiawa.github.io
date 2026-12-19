@@ -6,7 +6,7 @@ layout: homepage
 
 I received my Ph.D. degree from the Institute of Computing Technology, Chinese Academy of Sciences ([ICT](https://www.ict.ac.cn/)), where I was supervised by [Prof. Juan Cao](https://scholar.google.com/citations?user=fSBdNg0AAAAJ). Before that, I received my Bachelor's degree in Computer Science and Technology from Beijing Jiaotong University, where I was fortunate to work with [Prof. Jitao Sang](https://faculty.bjtu.edu.cn/9129/).
 
-I am sincerely grateful to Prof. Cao for her guidance and support throughout my Ph.D. years, and to my senior in the group [Qiang Sheng](https://sheng-qiang.github.io/) for his patient mentoring and many helpful discussions. Their advice shaped my research on news intent and misinformation, and I learned a great deal from both of them.
+I am sincerely grateful to Prof. Cao for her guidance and support throughout my Ph.D. years, and to my senior in the group [Qiang Sheng](https://sheng-qiang.github.io/) for his patient mentoring and many helpful discussions. What I learned from them goes beyond any single research topic: they shaped how I think through problems and how I approach my work.
 
 ## Research Interests
 
