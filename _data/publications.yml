@@ -8,7 +8,7 @@ main:
     pdf: https://dl.acm.org/doi/abs/10.1145/3770855.3817673
     page: https://github.com/ICTMCG
 
-- title: "Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference"
+  - title: "Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference"
     authors: <b><u>Zhengjia Wang</u></b>, Danding Wang, Qiang Sheng, Jiaying Wu, Juan Cao 
     conference_short: AAAI
     conference:	Proceedings of the 40th Annual AAAI Conference on Artificial Intelligence (AAAI 2026)
