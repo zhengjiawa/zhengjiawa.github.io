@@ -1,5 +1,13 @@
 main:
 
+  - title: "OASIS: Online Adaptive Steering for In-Training Safety of LLMs"
+    authors: Yifan Sun, Qiang Sheng, Ya Wu, <b><u>Zhengjia Wang</u></b>, Guang Yang, Shaofei Wang, Danding Wang, Juan Cao
+    conference_short: NIPS
+    conference: Proceedings of the 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026)
+    image: ./assets/img/nips26.png
+    pdf: https://openreview.net/pdf?id=5idvmMr6r1
+    page: https://github.com/ICTMCG/OASIS
+
   - title: "EvoFEND: Dual Memory-Driven Self-Evolving Fake News Detection"
     authors: Beizhe Hu, Qiang Sheng, Hao Mi, Jiaying Wu, <b><u>Zhengjia Wang</u></b>, Yuanlong Yu, Danding Wang, Xuming Hu, Juan Cao
     conference_short: KDD
